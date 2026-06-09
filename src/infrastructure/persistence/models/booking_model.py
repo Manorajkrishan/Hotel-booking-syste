@@ -1,6 +1,8 @@
-from sqlalchemy import Column, String, Enum, DateTime
-from .database import Base
-from ..domain.entities.booking import BookingStatus
+from sqlalchemy import Column, DateTime, Enum, String
+
+from ....domain.entities.booking import BookingStatus
+from ..database import Base
+
 
 class BookingModel(Base):
     __tablename__ = "bookings"

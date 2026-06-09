@@ -1,16 +1,23 @@
-from uuid import uuid4
 from datetime import datetime
 from decimal import Decimal
-from ..entities.guest import Guest
-from ..entities.room import Room
+from uuid import uuid4
+
 from ..entities.booking import Booking, BookingStatus
+from ..entities.guest import Guest
+from ..entities.payment import Payment, PaymentStatus
+from ..entities.room import Room
 from ..value_objects.booking_reference import BookingReference
 from ..value_objects.date_range import DateRange
-from ..value_objects.payment import Payment, PaymentStatus
+
 
 class BookingService:
     async def create_booking(
-        self, guest: Guest, room: Room, check_in: datetime, check_out: datetime, num_guests: int
+        self,
+        guest: Guest,
+        room: Room,
+        check_in: datetime,
+        check_out: datetime,
+        num_guests: int,
     ) -> Booking:
         if not guest.is_eligible():
             raise ValueError("Guest must be at least 18 years old")

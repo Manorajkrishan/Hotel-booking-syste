@@ -1,6 +1,8 @@
 from abc import ABC, abstractmethod
 from decimal import Decimal
-from ..domain.value_objects.payment import Payment
+
+from ...domain.entities.payment import Payment
+
 
 class IPaymentService(ABC):
     @abstractmethod

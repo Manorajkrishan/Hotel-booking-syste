@@ -1,0 +1,5 @@
+{
+  "source_directories": ["src"],
+  "exclude": ["tests/"],
+  "site_package_search_strategy": "all"
+}

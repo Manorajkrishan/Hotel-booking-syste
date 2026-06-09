@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 from decimal import Decimal
 
+
 @dataclass(frozen=True)
 class RoomType:
     type: str
@@ -9,7 +10,11 @@ class RoomType:
 
     @staticmethod
     def standard() -> "RoomType":
-        return RoomType(type="STANDARD", price_per_night=Decimal("100.00"), max_guests=2)
+        return RoomType(
+            type="STANDARD",
+            price_per_night=Decimal("100.00"),
+            max_guests=2,
+        )
 
     @staticmethod
     def deluxe() -> "RoomType":

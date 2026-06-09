@@ -1,6 +1,7 @@
-from sqlalchemy import Column, String, Integer
-from uuid import UUID
-from .database import Base
+from sqlalchemy import Column, Integer, String
+
+from ..database import Base
+
 
 class GuestModel(Base):
     __tablename__ = "guests"

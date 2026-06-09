@@ -1,7 +1,10 @@
-from uuid import UUID
 from datetime import datetime
+from uuid import UUID
+
 from pydantic import BaseModel
-from ..domain.entities.booking import Booking, BookingStatus
+
+from ...domain.entities.booking import Booking
+
 
 class BookingCreateDTO(BaseModel):
     guest_id: UUID
@@ -9,6 +12,7 @@ class BookingCreateDTO(BaseModel):
     check_in: datetime
     check_out: datetime
     num_guests: int
+
 
 class BookingDTO(BaseModel):
     booking_id: UUID

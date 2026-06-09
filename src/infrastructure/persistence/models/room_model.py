@@ -1,5 +1,7 @@
-from sqlalchemy import Column, String
-from .database import Base
+from sqlalchemy import Column, Integer, String
+
+from ..database import Base
+
 
 class RoomModel(Base):
     __tablename__ = "rooms"

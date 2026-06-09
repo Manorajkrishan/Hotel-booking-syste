@@ -1,6 +1,7 @@
-import string
 import random
+import string
 from dataclasses import dataclass
+
 
 @dataclass(frozen=True)
 class BookingReference:
